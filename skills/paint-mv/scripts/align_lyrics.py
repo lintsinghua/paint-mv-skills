@@ -22,7 +22,7 @@ import statistics
 import sys
 
 CJK = re.compile(r'[\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff\uac00-\ud7af]')
-MARKER = re.compile(r'^\s*(\[[^\]]*\]|\([^)]*\)|【[^】]*】|(verse|chorus|bridge|intro|outro|hook|pre-chorus)\s*\d*\s*:?)\s*$', re.I)
+MARKER = re.compile(r'^\s*(\[[^\]]*\]|\([^)]*\)|【[^】]*】|(verse|chorus|bridge|intro|outro|hook|pre-chorus|مقطع|لازمة|كورس|مقدمة|خاتمة)\s*\d*\s*:?)\s*$', re.I)
 
 try:
     from zhconv import convert as _zh
